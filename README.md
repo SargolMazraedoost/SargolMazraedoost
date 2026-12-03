@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="github-profile-banner.gif" alt="Animated pixel-art research profile banner" width="100%" />
@@ -7,7 +6,7 @@
 
 </div>
 
----
+------------------------------------------------------------------------
 
 ## About Me
 
@@ -19,7 +18,7 @@ My work encompasses **molecular property prediction, chromatographic retention t
 
 My broader research objective is to bridge **artificial intelligence, computational chemistry, and molecular modeling** to advance our understanding of complex chemical and biological systems.
 
----
+------------------------------------------------------------------------
 
 ## Research Workflow
 
@@ -29,7 +28,7 @@ My broader research objective is to bridge **artificial intelligence, computatio
 
 </div>
 
----
+------------------------------------------------------------------------
 
 ## Research Overview
 
@@ -41,23 +40,31 @@ My broader research objective is to bridge **artificial intelligence, computatio
 
 ### Research Areas
 
-**AI-Driven Cheminformatics & Bioinformatics**
+#### Artificial Intelligence and Molecular Informatics (인공지능 및 분자정보학)
 
-**Machine Learning & Deep Learning**
+- **AI-Driven Cheminformatics and Bioinformatics** (인공지능 기반 화학정보학 및 생물정보학)
+- **Machine Learning and Deep Learning** (기계학습 및 딥러닝)
+- **Molecular Representation Learning and SMILES-Based Modeling** (분자 표현 학습 및 SMILES 기반 모델링)
 
-**Molecular Property Prediction (QSPR / QSAR / QSRR)**
+#### Molecular Property Prediction (분자 물성 예측)
 
-**Chromatographic Retention Time Prediction**
+- **Quantitative Structure–Retention Relationship (QSRR) Modeling** (정량적 구조-머무름 관계 모델링)
+- **Quantitative Structure–Activity Relationship (QSAR) Modeling** (정량적 구조-활성 관계 모델링)
+- **Quantitative Structure–Property Relationship (QSPR) Modeling** (정량적 구조-물성 관계 모델링)
 
-**Density Functional Theory & Computational Chemistry**
+#### Computational Chemistry and Molecular Simulations (계산화학 및 분자 시뮬레이션)
 
-**Molecular Docking & Virtual Screening**
+- **Density Functional Theory (DFT) and Quantum Chemical Modeling** (밀도범함수이론 및 양자화학 모델링)
+- **Molecular Dynamics (MD) Simulations** (분자동역학 시뮬레이션)
+- **Binding and Solvation Free Energy Calculations** (결합 및 용매화 자유에너지 계산)
 
-**Molecular Dynamics & Free Energy Calculations**
+#### Structure-Based Drug Discovery (구조 기반 신약 개발)
 
-**Protein–Ligand & Protein–Protein Interactions**
+- **Computer-Aided Drug Design and Virtual Screening** (컴퓨터 기반 신약 설계 및 가상 스크리닝)
+- **Molecular Docking and Binding Affinity Prediction** (분자 도킹 및 결합 친화도 예측)
+- **Protein–Ligand and Protein–Protein Interaction Analysis** (단백질-리간드 및 단백질-단백질 상호작용 분석)
 
----
+------------------------------------------------------------------------
 
 ## Selected Research Projects
 
@@ -144,7 +151,7 @@ An integrative computational pipeline for identifying mutations predicted to enh
 </tr>
 </table>
 
----
+------------------------------------------------------------------------
 
 ## Doctoral Dissertation
 
@@ -152,7 +159,7 @@ An integrative computational pipeline for identifying mutations predicted to enh
 
 **Ph.D. in Chemical Convergence Engineering**
 
-Pukyong National University, Busan, South Korea | **2025**
+Pukyong National University, Busan, South Korea \| **2025**
 
 **Research Focus**
 
@@ -168,7 +175,7 @@ The research combined machine learning, deep learning, density functional theory
 
 [Dissertation DOI](https://doi.org/10.23171/pknu.200000899818.21031.0077498) · [Institutional Repository](https://repository.pknu.ac.kr:8443/handle/2021.oak/34340)
 
----
+------------------------------------------------------------------------
 
 ## Current Research Directions
 
@@ -194,7 +201,7 @@ Developing transferable QSRR models and deep learning frameworks for chromatogra
 
 Investigating molecular solvation, solvent effects, intermolecular interactions, and thermodynamic properties through molecular dynamics and free-energy calculations.
 
----
+------------------------------------------------------------------------
 
 ## Selected Publications
 
@@ -239,7 +246,7 @@ For my complete and most up-to-date publication list, please visit my [Google Sc
 
 </details>
 
----
+------------------------------------------------------------------------
 
 ## Academic Background
 
@@ -252,41 +259,47 @@ For my complete and most up-to-date publication list, please visit my [Google Sc
 
 **Full-Time Research Professor (전임연구교수)**  
 AI-Driven Cheminformatics and Bioinformatics  
-South Korea | **September 2026 – Present**
+Busan, South Korea \| **September 2026 – Present**
 
 <br>
 
-**Postdoctoral Research Fellow (전임연구원)**  
-Computational Chemistry and Molecular Modeling  
-South Korea | **September 2025 – August 2026**
+**Postdoctoral Research Fellow (박사후 연구원)**  
+AI-Driven Cheminformatics and Bioinformatics  
+Busan, South Korea \| **September 2025 – August 2026**
 
----
+------------------------------------------------------------------------
 
 ### Education
 
-**Ph.D. in Chemical Convergence Engineering**  
-Pukyong National University, South Korea  
-**2021–2025**
+**Ph.D. in Chemical Convergence Engineering (박사)**  
+**Intelligent Systems Laboratory, Department of Chemical Convergence Engineering**  
+Pukyong National University (PKNU, 부경대학교), Busan, South Korea  
+**August 2021 – August 2025**
+
+- **Dissertation:** *Integrative Data-Driven and First-Principle Approaches for Chromatographic Retention Time Prediction and Binding Affinity Enhancement*
+- **GPA:** 4.43 / 4.50
 
 <br>
 
-**M.Sc. in Microbiology**  
+**M.Sc. in Microbiology (석사)**  
 Islamic Azad University of Lahijan, Iran  
-**2017–2019**
+**January 2017 – January 2019**
+
+- **Thesis:** *Investigating the Chemical Interaction Space Governed by Bacterial Carbonic Anhydrases and Carbonic Anhydrase Inhibitors in Burkholderia pseudomallei and Francisella tularensis*
 
 <br>
 
-**B.Sc. in Cell and Molecular Biology**  
+**B.Sc. in Cell and Molecular Biology (Microbiology) (학사)**  
 Islamic Azad University of Lahijan, Iran  
-**2013–2017**
+**September 2013 – January 2017**
 
----
+------------------------------------------------------------------------
 
 ### Awards & Honors
 
 **Outstanding International Student Award**
 
-자랑스러운 국립부경대학교 외국인 유학생
+자랑스러운 국립 부경대학교 외국인 유학생
 
 Pukyong National University, South Korea  
 **August 20, 2025**
@@ -299,7 +312,7 @@ Pukyong National University, South Korea
 
 Recognized for research involving machine learning, deep learning, density functional theory, and chromatographic retention time modeling.
 
----
+------------------------------------------------------------------------
 
 ### Conference Presentations
 
@@ -311,7 +324,7 @@ Research presented at the following scientific societies:
 - **KMB** — Korean Society for Microbiology and Biotechnology
 - **KPPS** — Korean Peptide and Protein Society
 
----
+------------------------------------------------------------------------
 
 ### Peer Reviewer
 
@@ -332,7 +345,7 @@ AI
 
 AI in Medicine
 
-Antioxidants 
+Antioxidants
 
 Applied Sciences
 
@@ -356,7 +369,7 @@ Biomolecules
 
 Biosciences Biotechnology Research Asia
 
-BioTech 
+BioTech
 
 Brain Sciences
 
@@ -372,7 +385,7 @@ Computers in Biology and Medicine
 
 Data
 
-Diseases 
+Diseases
 
 Electroanalysis
 
@@ -404,7 +417,7 @@ International Journal of Molecular Sciences
 
 International Journal of Plant & Soil Science
 
-International Journal of Translational Medicine 
+International Journal of Translational Medicine
 
 Journal of Advances in Biology & Biotechnology
 
@@ -446,7 +459,7 @@ Technologies
 
 </details>
 
----
+------------------------------------------------------------------------
 
 ### Languages
 
@@ -458,7 +471,7 @@ Technologies
 
 </details>
 
----
+------------------------------------------------------------------------
 
 ## Computational Toolkit
 
@@ -487,7 +500,7 @@ Technologies
 
 </div>
 
----
+------------------------------------------------------------------------
 
 ## Connect With Me
 
@@ -525,19 +538,15 @@ Technologies
 
 **Additional Academic Profiles**
 
-[Scopus](https://www.scopus.com/authid/detail.uri?authorId=57203482383) ·
-[Loop](https://loop.frontiersin.org/people/757028/overview?referrer=orcid_profile) ·
-[SciProfiles](https://sciprofiles.com/profile/1663563)
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=57203482383) · [Loop](https://loop.frontiersin.org/people/757028/overview?referrer=orcid_profile) · [SciProfiles](https://sciprofiles.com/profile/1663563)
 
 <br>
 
-📧 **Email:** [Sargol.mazraedoost7@gmail.com](mailto:Sargol.mazraedoost7@gmail.com)
+📧 **Email:** [<Sargol.mazraedoost7@gmail.com>](mailto:Sargol.mazraedoost7@gmail.com)
 
 </div>
 
----
-
-
+------------------------------------------------------------------------
 
 <div align="center">
 
