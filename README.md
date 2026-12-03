@@ -10,14 +10,9 @@
 
 ## About Me
 
-I am a **Full-Time Research Professor (전임연구교수)** based in South Korea, holding a **Ph.D. in Chemical Convergence Engineering from Pukyong National University (PKNU, 부경대학교)**, Busan, South Korea.
+I currently serve as a **Full-Time Research Professor (전임연구교수)**, a position I have held since September 2026, following my appointment as a **Postdoctoral Research Fellow (박사후연구원)** from September 2025 to August 2026. I received my **Ph.D. in Chemical Convergence Engineering** from Pukyong National University (부경대학교), Busan, South Korea, in August 2025, following my doctoral studies from August 2021 to August 2025.
 
-My research focuses on **artificial intelligence (AI)-driven cheminformatics and bioinformatics**, integrating machine learning, deep learning, quantitative structure–property relationships (QSPR), quantitative structure–activity relationships (QSAR), quantitative structure–retention relationships (QSRR), molecular docking, and molecular dynamics simulations.
-
-My work encompasses **molecular property prediction, chromatographic retention time modeling, and protein–ligand and protein–protein interactions**, emphasizing the development of predictive, interpretable, and computationally efficient approaches to molecular sciences.
-
-My broader research objective is to bridge **artificial intelligence, computational chemistry, and molecular modeling** to advance our understanding of complex chemical and biological systems.
-
+My research centers on **AI-driven cheminformatics and bioinformatics (인공지능 기반 화학정보학·생물정보학)**, integrating density functional theory (DFT), machine learning (ML), deep learning (DL), and quantitative structure–retention relationship (QSRR), quantitative structure–activity relationship (QSAR), and quantitative structure–property relationship (QSPR) modeling. My research also encompasses molecular docking and molecular dynamics (MD) simulations to predict molecular properties and investigate protein–ligand and protein–protein interactions (분자 특성 예측 및 단백질 상호작용 분석).
 ------------------------------------------------------------------------
 
 ## Research Workflow
