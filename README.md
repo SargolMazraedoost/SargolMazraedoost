@@ -8,6 +8,7 @@
 
 ------------------------------------------------------------------------
 
+
 ## About Me
 
 I currently serve as a **Full-Time Research Professor (전임연구교수)**, a position I have held since September 2026, following my appointment as a **Postdoctoral Research Fellow (박사후연구원)** from September 2025 to August 2026. I received my **Ph.D. in Chemical Convergence Engineering** from Pukyong National University (부경대학교), Busan, South Korea, in August 2025, following my doctoral studies from August 2021 to August 2025.
