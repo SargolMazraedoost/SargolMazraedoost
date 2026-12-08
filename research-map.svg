@@ -4,8 +4,8 @@
 
   <desc id="desc">
     AI and chemistry at the center, connected to cheminformatics,
-    deep learning, DFT, molecular dynamics, binding affinity,
-    and retention time.
+    deep learning, DFT, molecular dynamics, QSRR, QSAR, QSPR,
+    and binding affinity.
   </desc>
 
   <!-- Background -->
@@ -128,11 +128,12 @@
       rx="14"
     />
 
+    <!-- top middle box made a bit taller for 2 lines -->
     <rect
-      x="384"
-      y="18"
-      width="232"
-      height="56"
+      x="372"
+      y="12"
+      width="256"
+      height="72"
       rx="14"
     />
 
@@ -171,8 +172,13 @@
       MOLECULAR DYNAMICS
     </text>
 
-    <text x="500" y="53" font-size="16.5">
-      RETENTION TIME
+    <!-- revised top middle -->
+    <text x="500" y="43" font-size="15.5">
+      QSRR · QSAR · QSPR
+    </text>
+
+    <text x="500" y="63" font-size="12.5" fill="#dbe3e6">
+      RETENTION · ACTIVITY · PROPERTIES
     </text>
 
     <text x="500" y="351" font-size="16.5">
