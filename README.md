@@ -1,3 +1,5 @@
+<div align="justify">
+
 <div align="center">
 
 <img src="github-profile-banner.gif" alt="Animated pixel-art research profile banner" width="100%" />
@@ -8,12 +10,7 @@
 
 ------------------------------------------------------------------------
 
-<h2>About Me</h2>
-
-<div style="text-align: justify; text-justify: inter-word; line-height: 1.7;">
-
-
-<h2>About Me</h2>
+## About Me
 
 <p align="justify">
 I currently serve as a <strong>Full-Time Research Professor (전임연구교수)</strong>, a position I have held since September 2026, following my appointment as a <strong>Postdoctoral Research Fellow (박사후연구원)</strong> from September 2025 to August 2026. I received my <strong>Ph.D. in Chemical Convergence Engineering</strong> from Pukyong National University (부경대학교), Busan, South Korea, in August 2025, following my doctoral studies from August 2021 to August 2025.
@@ -22,7 +19,6 @@ I currently serve as a <strong>Full-Time Research Professor (전임연구교수)
 <p align="justify">
 My research centers on <strong>AI-driven cheminformatics and bioinformatics (인공지능 기반 화학정보학·생물정보학)</strong>, integrating density functional theory (DFT), machine learning (ML), deep learning (DL), and quantitative structure–retention relationship (QSRR), quantitative structure–activity relationship (QSAR), and quantitative structure–property relationship (QSPR) modeling. My research also encompasses molecular docking and molecular dynamics (MD) simulations to predict molecular properties and investigate protein–ligand and protein–protein interactions (분자 특성 예측 및 단백질 상호작용 분석).
 </p>
-
 
 ------------------------------------------------------------------------
 
@@ -48,109 +44,123 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 #### Artificial Intelligence and Molecular Informatics (인공지능 및 분자정보학)
 
-- **AI-Driven Cheminformatics and Bioinformatics** (인공지능 기반 화학정보학 및 생물정보학)
-- **Machine Learning and Deep Learning** (기계학습 및 딥러닝)
-- **Molecular Representation Learning and SMILES-Based Modeling** (분자 표현 학습 및 SMILES 기반 모델링)
+<ul>
+<li align="justify"><strong>AI-Driven Cheminformatics and Bioinformatics</strong> (인공지능 기반 화학정보학 및 생물정보학)</li>
+<li align="justify"><strong>Machine Learning and Deep Learning</strong> (기계학습 및 딥러닝)</li>
+<li align="justify"><strong>Molecular Representation Learning and SMILES-Based Modeling</strong> (분자 표현 학습 및 SMILES 기반 모델링)</li>
+</ul>
 
 #### Molecular Property Prediction (분자 물성 예측)
 
-- **Quantitative Structure–Retention Relationship (QSRR) Modeling** (정량적 구조-머무름 관계 모델링)
-- **Quantitative Structure–Activity Relationship (QSAR) Modeling** (정량적 구조-활성 관계 모델링)
-- **Quantitative Structure–Property Relationship (QSPR) Modeling** (정량적 구조-물성 관계 모델링)
+<ul>
+<li align="justify"><strong>Quantitative Structure–Retention Relationship (QSRR) Modeling</strong> (정량적 구조-머무름 관계 모델링)</li>
+<li align="justify"><strong>Quantitative Structure–Activity Relationship (QSAR) Modeling</strong> (정량적 구조-활성 관계 모델링)</li>
+<li align="justify"><strong>Quantitative Structure–Property Relationship (QSPR) Modeling</strong> (정량적 구조-물성 관계 모델링)</li>
+</ul>
 
 #### Computational Chemistry and Molecular Simulations (계산화학 및 분자 시뮬레이션)
 
-- **Density Functional Theory (DFT) and Quantum Chemical Modeling** (밀도범함수이론 및 양자화학 모델링)
-- **Molecular Dynamics (MD) Simulations** (분자동역학 시뮬레이션)
-- **Binding and Solvation Free Energy Calculations** (결합 및 용매화 자유에너지 계산)
+<ul>
+<li align="justify"><strong>Density Functional Theory (DFT) and Quantum Chemical Modeling</strong> (밀도범함수이론 및 양자화학 모델링)</li>
+<li align="justify"><strong>Molecular Dynamics (MD) Simulations</strong> (분자동역학 시뮬레이션)</li>
+<li align="justify"><strong>Binding and Solvation Free Energy Calculations</strong> (결합 및 용매화 자유에너지 계산)</li>
+</ul>
 
 #### Structure-Based Drug Discovery (구조 기반 신약 개발)
 
-- **Computer-Aided Drug Design and Virtual Screening** (컴퓨터 기반 신약 설계 및 가상 스크리닝)
-- **Molecular Docking and Binding Affinity Prediction** (분자 도킹 및 결합 친화도 예측)
-- **Protein–Ligand and Protein–Protein Interaction Analysis** (단백질-리간드 및 단백질-단백질 상호작용 분석)
+<ul>
+<li align="justify"><strong>Computer-Aided Drug Design and Virtual Screening</strong> (컴퓨터 기반 신약 설계 및 가상 스크리닝)</li>
+<li align="justify"><strong>Molecular Docking and Binding Affinity Prediction</strong> (분자 도킹 및 결합 친화도 예측)</li>
+<li align="justify"><strong>Protein–Ligand and Protein–Protein Interaction Analysis</strong> (단백질-리간드 및 단백질-단백질 상호작용 분석)</li>
+</ul>
 
 ------------------------------------------------------------------------
 
 ## Selected Research Projects
 
-A selection of my published research integrating artificial intelligence, computational chemistry, and molecular modeling to address challenges in chromatographic retention time prediction and molecular interactions.
+<p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, and molecular modeling to address challenges in chromatographic retention time prediction and molecular interactions.</p>
 
 <table>
 <tr>
 
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="justify">
 
 ### 01 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
 
-**SMILES → Retention Time**
+<p align="justify"><strong>SMILES → Retention Time</strong></p>
 
-A hybrid Transformer–Bidirectional Long Short-Term Memory (BiLSTM) framework for predicting chromatographic retention times directly from molecular SMILES representations.
+<p align="justify">A hybrid Transformer–Bidirectional Long Short-Term Memory (BiLSTM) framework for predicting chromatographic retention times directly from molecular SMILES representations.</p>
 
-**Research Highlights**
+<p align="justify"><strong>Research Highlights</strong></p>
 
-- Dataset: **77,980 molecules**
-- Hybrid Transformer–BiLSTM architecture
-- Direct SMILES-based retention time prediction
-- Application of deep learning to cheminformatics
+<ul>
+<li align="justify">Dataset: <strong>77,980 molecules</strong></li>
+<li align="justify">Hybrid Transformer–BiLSTM architecture</li>
+<li align="justify">Direct SMILES-based retention time prediction</li>
+<li align="justify">Application of deep learning to cheminformatics</li>
+</ul>
 
-**Methods**
+<p align="justify"><strong>Methods</strong></p>
 
-`Transformer` `BiLSTM` `Deep Learning` `SMILES`
+<p align="justify"><code>Transformer</code> <code>BiLSTM</code> <code>Deep Learning</code> <code>SMILES</code></p>
 
-**Resources**
+<p align="justify"><strong>Resources</strong></p>
 
-[Publication](https://doi.org/10.1021/acs.jcim.5c00167) · [Source Code](https://github.com/SargolMazraedoost/RT-TR)
+<p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">Publication</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a></p>
 
 </td>
 
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="justify">
 
 ### 02 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
 
-**Molecular Descriptors → Retention Prediction**
+<p align="justify"><strong>Molecular Descriptors → Retention Prediction</strong></p>
 
-A machine learning framework combining density functional theory-derived molecular descriptors and chromatographic parameters to predict retention behavior across reversed-phase HPLC columns.
+<p align="justify">A machine learning framework combining density functional theory-derived molecular descriptors and chromatographic parameters to predict retention behavior across reversed-phase HPLC columns.</p>
 
-**Research Highlights**
+<p align="justify"><strong>Research Highlights</strong></p>
 
-- Cross-column chromatographic modeling
-- Quantum chemical molecular descriptors
-- Predictive Q²: **0.989**
-- RMSEP: **0.749 min**
+<ul>
+<li align="justify">Cross-column chromatographic modeling</li>
+<li align="justify">Quantum chemical molecular descriptors</li>
+<li align="justify">Predictive Q²: <strong>0.989</strong></li>
+<li align="justify">RMSEP: <strong>0.749 min</strong></li>
+</ul>
 
-**Methods**
+<p align="justify"><strong>Methods</strong></p>
 
-`DFT` `QSRR` `Gradient Boosting` `RP-HPLC`
+<p align="justify"><code>DFT</code> <code>QSRR</code> <code>Gradient Boosting</code> <code>RP-HPLC</code></p>
 
-**Resources**
+<p align="justify"><strong>Resources</strong></p>
 
-[Publication](https://doi.org/10.1007/s00216-024-05243-7) · [Repository](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
+<p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">Publication</a> · <a href="https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning">Repository</a></p>
 
 </td>
 
-<td width="33%" valign="top">
+<td width="33%" valign="top" align="justify">
 
 ### 03 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
 
-**Protein Mutations → Binding Affinity**
+<p align="justify"><strong>Protein Mutations → Binding Affinity</strong></p>
 
-An integrative computational pipeline for identifying mutations predicted to enhance protein–protein binding affinity in the MBD2–p66α coiled-coil complex.
+<p align="justify">An integrative computational pipeline for identifying mutations predicted to enhance protein–protein binding affinity in the MBD2–p66α coiled-coil complex.</p>
 
-**Research Highlights**
+<p align="justify"><strong>Research Highlights</strong></p>
 
-- **565** mutations screened
-- **10** candidates evaluated
-- Stabilizing candidates: **K149I, K149L, K163L**
-- Binding free-energy analysis
+<ul>
+<li align="justify"><strong>565</strong> mutations screened</li>
+<li align="justify"><strong>10</strong> candidates evaluated</li>
+<li align="justify">Stabilizing candidates: <strong>K149I, K149L, K163L</strong></li>
+<li align="justify">Binding free-energy analysis</li>
+</ul>
 
-**Methods**
+<p align="justify"><strong>Methods</strong></p>
 
-`Molecular Dynamics` `Alchemical Free Energy` `MM/PBSA` `Protein Engineering`
+<p align="justify"><code>Molecular Dynamics</code> <code>Alchemical Free Energy</code> <code>MM/PBSA</code> <code>Protein Engineering</code></p>
 
-**Resources**
+<p align="justify"><strong>Resources</strong></p>
 
-[Publication](https://doi.org/10.1002/bkcs.12923) · [Repository](https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity)
+<p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">Publication</a> · <a href="https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity">Repository</a></p>
 
 </td>
 
@@ -163,49 +173,49 @@ An integrative computational pipeline for identifying mutations predicted to enh
 
 ### [Integrative Data-Driven and First-Principle Approaches for Chromatographic Retention Time Prediction and Binding Affinity Enhancement](https://repository.pknu.ac.kr:8443/handle/2021.oak/34340)
 
-**Ph.D. in Chemical Convergence Engineering**
+<p align="justify"><strong>Ph.D. in Chemical Convergence Engineering</strong></p>
 
-Pukyong National University, Busan, South Korea \| **2025**
+<p align="justify">Pukyong National University, Busan, South Korea | <strong>2025</strong></p>
 
-**Research Focus**
+<p align="justify"><strong>Research Focus</strong></p>
 
-My doctoral research integrated data-driven modeling and first-principles computational approaches to improve chromatographic retention time prediction and protein binding affinity enhancement.
+<p align="justify">My doctoral research integrated data-driven modeling and first-principles computational approaches to improve chromatographic retention time prediction and protein binding affinity enhancement.</p>
 
-The research combined machine learning, deep learning, density functional theory, molecular dynamics simulations, and free-energy calculations.
+<p align="justify">The research combined machine learning, deep learning, density functional theory, molecular dynamics simulations, and free-energy calculations.</p>
 
-**Core Methods**
+<p align="justify"><strong>Core Methods</strong></p>
 
-`Machine Learning` `Deep Learning` `DFT` `QSRR` `SMILES` `Molecular Dynamics` `Alchemical Free Energy` `Computational Biophysics`
+<p align="justify"><code>Machine Learning</code> <code>Deep Learning</code> <code>DFT</code> <code>QSRR</code> <code>SMILES</code> <code>Molecular Dynamics</code> <code>Alchemical Free Energy</code> <code>Computational Biophysics</code></p>
 
-**Dissertation Resources**
+<p align="justify"><strong>Dissertation Resources</strong></p>
 
-[Dissertation DOI](https://doi.org/10.23171/pknu.200000899818.21031.0077498) · [Institutional Repository](https://repository.pknu.ac.kr:8443/handle/2021.oak/34340)
+<p align="justify"><a href="https://doi.org/10.23171/pknu.200000899818.21031.0077498">Dissertation DOI</a> · <a href="https://repository.pknu.ac.kr:8443/handle/2021.oak/34340">Institutional Repository</a></p>
 
 ------------------------------------------------------------------------
 
 ## Current Research Directions
 
-My current computational research extends across several interconnected areas of molecular sciences.
+<p align="justify">My current computational research extends across several interconnected areas of molecular sciences.</p>
 
 ### Molecular Representation Learning
 
-Exploring molecular fingerprints, graph neural networks, molecular language models, and structure-aware representations for chemical property prediction.
+<p align="justify">Exploring molecular fingerprints, graph neural networks, molecular language models, and structure-aware representations for chemical property prediction.</p>
 
 ### Molecular Docking & Molecular Dynamics
 
-Investigating protein–ligand and protein–protein interactions using molecular docking, molecular dynamics simulations, and binding free-energy calculations.
+<p align="justify">Investigating protein–ligand and protein–protein interactions using molecular docking, molecular dynamics simulations, and binding free-energy calculations.</p>
 
 ### Quantum Chemistry & Molecular Properties
 
-Integrating quantum chemical descriptors, physicochemical information, and machine learning to investigate and predict molecular properties.
+<p align="justify">Integrating quantum chemical descriptors, physicochemical information, and machine learning to investigate and predict molecular properties.</p>
 
 ### Chromatographic Retention Modeling
 
-Developing transferable QSRR models and deep learning frameworks for chromatographic retention time prediction.
+<p align="justify">Developing transferable QSRR models and deep learning frameworks for chromatographic retention time prediction.</p>
 
 ### Molecular Solvation & Free Energy
 
-Investigating molecular solvation, solvent effects, intermolecular interactions, and thermodynamic properties through molecular dynamics and free-energy calculations.
+<p align="justify">Investigating molecular solvation, solvent effects, intermolecular interactions, and thermodynamic properties through molecular dynamics and free-energy calculations.</p>
 
 ------------------------------------------------------------------------
 
@@ -216,25 +226,25 @@ Investigating molecular solvation, solvent effects, intermolecular interactions,
 
 <br>
 
-For my complete and most up-to-date publication list, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=tosxQUIAAAAJ&hl=en).
+<p align="justify">For my complete and most up-to-date publication list, please visit my <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
 
-**1. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model**
+<p align="justify"><strong>1. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model</strong></p>
 
-*Journal of Chemical Information and Modeling*, 65(7), 3343–3356.
+<p align="justify"><em>Journal of Chemical Information and Modeling</em>, 65(7), 3343–3356.</p>
 
-[DOI](https://doi.org/10.1021/acs.jcim.5c00167) · [Source Code](https://github.com/SargolMazraedoost/RT-TR)
+<p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">DOI</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a></p>
 
-**2. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications**
+<p align="justify"><strong>2. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications</strong></p>
 
-*Bulletin of the Korean Chemical Society*, 46(1), 57–68.
+<p align="justify"><em>Bulletin of the Korean Chemical Society</em>, 46(1), 57–68.</p>
 
-[DOI](https://doi.org/10.1002/bkcs.12923)
+<p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">DOI</a></p>
 
-**3. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning**
+<p align="justify"><strong>3. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning</strong></p>
 
-*Analytical and Bioanalytical Chemistry*, 416(12), 2951–2968.
+<p align="justify"><em>Analytical and Bioanalytical Chemistry</em>, 416(12), 2951–2968.</p>
 
-[DOI](https://doi.org/10.1007/s00216-024-05243-7)
+<p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">DOI</a></p>
 
 <br>
 
@@ -263,205 +273,211 @@ For my complete and most up-to-date publication list, please visit my [Google Sc
 
 ### Academic Appointments
 
-**Full-Time Research Professor (전임연구교수)**  
-AI-Driven Cheminformatics and Bioinformatics  
-Busan, South Korea \| **September 2026 – Present**
+<p align="justify"><strong>Full-Time Research Professor (전임연구교수)</strong><br />
+AI-Driven Cheminformatics and Bioinformatics<br />
+Busan, South Korea | <strong>September 2026 – Present</strong></p>
 
 <br>
 
-**Postdoctoral Research Fellow (박사후 연구원)**  
-AI-Driven Cheminformatics and Bioinformatics  
-Busan, South Korea \| **September 2025 – August 2026**
+<p align="justify"><strong>Postdoctoral Research Fellow (박사후 연구원)</strong><br />
+AI-Driven Cheminformatics and Bioinformatics<br />
+Busan, South Korea | <strong>September 2025 – August 2026</strong></p>
 
 ------------------------------------------------------------------------
 
 ### Education
 
-**Ph.D. in Chemical Convergence Engineering (박사)**  
-**Intelligent Systems Laboratory, Department of Chemical Convergence Engineering**  
-Pukyong National University (PKNU, 부경대학교), Busan, South Korea  
-**August 2021 – August 2025**
+<p align="justify"><strong>Ph.D. in Chemical Convergence Engineering (박사)</strong><br />
+<strong>Intelligent Systems Laboratory, Department of Chemical Convergence Engineering</strong><br />
+Pukyong National University (PKNU, 부경대학교), Busan, South Korea<br />
+<strong>August 2021 – August 2025</strong></p>
 
-- **Dissertation:** *Integrative Data-Driven and First-Principle Approaches for Chromatographic Retention Time Prediction and Binding Affinity Enhancement*
-- **GPA:** 4.43 / 4.50
-
-<br>
-
-**M.Sc. in Microbiology (석사)**  
-Islamic Azad University of Lahijan, Iran  
-**January 2017 – January 2019**
-
-- **Thesis:** *Investigating the Chemical Interaction Space Governed by Bacterial Carbonic Anhydrases and Carbonic Anhydrase Inhibitors in Burkholderia pseudomallei and Francisella tularensis*
+<ul>
+<li align="justify"><strong>Dissertation:</strong> <em>Integrative Data-Driven and First-Principle Approaches for Chromatographic Retention Time Prediction and Binding Affinity Enhancement</em></li>
+<li align="justify"><strong>GPA:</strong> 4.43 / 4.50</li>
+</ul>
 
 <br>
 
-**B.Sc. in Cell and Molecular Biology (Microbiology) (학사)**  
-Islamic Azad University of Lahijan, Iran  
-**September 2013 – January 2017**
+<p align="justify"><strong>M.Sc. in Microbiology (석사)</strong><br />
+Islamic Azad University of Lahijan, Iran<br />
+<strong>January 2017 – January 2019</strong></p>
+
+<ul>
+<li align="justify"><strong>Thesis:</strong> <em>Investigating the Chemical Interaction Space Governed by Bacterial Carbonic Anhydrases and Carbonic Anhydrase Inhibitors in Burkholderia pseudomallei and Francisella tularensis</em></li>
+</ul>
+
+<br>
+
+<p align="justify"><strong>B.Sc. in Cell and Molecular Biology (Microbiology) (학사)</strong><br />
+Islamic Azad University of Lahijan, Iran<br />
+<strong>September 2013 – January 2017</strong></p>
 
 ------------------------------------------------------------------------
 
 ### Awards & Honors
 
-**Outstanding International Student Award**
+<p align="justify"><strong>Outstanding International Student Award</strong></p>
 
-자랑스러운 국립 부경대학교 외국인 유학생
+<p align="justify">자랑스러운 국립 부경대학교 외국인 유학생</p>
 
-Pukyong National University, South Korea  
-**August 20, 2025**
+<p align="justify">Pukyong National University, South Korea<br />
+<strong>August 20, 2025</strong></p>
 
 <br>
 
-**Three Presentation Awards — Korean Institute of Chemical Engineers (KIChE)**
+<p align="justify"><strong>Three Presentation Awards — Korean Institute of Chemical Engineers (KIChE)</strong></p>
 
-**2022–2024**
+<p align="justify"><strong>2022–2024</strong></p>
 
-Recognized for research involving machine learning, deep learning, density functional theory, and chromatographic retention time modeling.
+<p align="justify">Recognized for research involving machine learning, deep learning, density functional theory, and chromatographic retention time modeling.</p>
 
 ------------------------------------------------------------------------
 
 ### Conference Presentations
 
-Research presented at the following scientific societies:
+<p align="justify">Research presented at the following scientific societies:</p>
 
-- **KCS** — Korean Chemical Society
-- **KIChE** — Korean Institute of Chemical Engineers
-- **KSBB** — Korean Society for Biotechnology and Bioengineering
-- **KMB** — Korean Society for Microbiology and Biotechnology
-- **KPPS** — Korean Peptide and Protein Society
+<ul>
+<li align="justify"><strong>KCS</strong> — Korean Chemical Society</li>
+<li align="justify"><strong>KIChE</strong> — Korean Institute of Chemical Engineers</li>
+<li align="justify"><strong>KSBB</strong> — Korean Society for Biotechnology and Bioengineering</li>
+<li align="justify"><strong>KMB</strong> — Korean Society for Microbiology and Biotechnology</li>
+<li align="justify"><strong>KPPS</strong> — Korean Peptide and Protein Society</li>
+</ul>
 
 ------------------------------------------------------------------------
 
 ### Peer Reviewer
 
-**Peer Reviewer for International Scientific Journals**
+<p align="justify"><strong>Peer Reviewer for International Scientific Journals</strong></p>
 
-Actively contributing to the scientific peer-review process across artificial intelligence, cheminformatics, bioinformatics, computational chemistry, molecular modeling, biotechnology, and interdisciplinary life sciences.
+<p align="justify">Actively contributing to the scientific peer-review process across artificial intelligence, cheminformatics, bioinformatics, computational chemistry, molecular modeling, biotechnology, and interdisciplinary life sciences.</p>
 
-**Peer-Review Record:** [Web of Science Researcher Profile](https://www.webofscience.com/wos/author/record/AAG-1225-2020)
+<p align="justify"><strong>Peer-Review Record:</strong> <a href="https://www.webofscience.com/wos/author/record/AAG-1225-2020">Web of Science Researcher Profile</a></p>
 
 <details>
 <summary><b>View Journals and Editorial Platforms </b></summary>
 
 <br>
 
-ACS Omega
+<p align="justify">ACS Omega</p>
 
-AI
+<p align="justify">AI</p>
 
-AI in Medicine
+<p align="justify">AI in Medicine</p>
 
-Antioxidants
+<p align="justify">Antioxidants</p>
 
-Applied Sciences
+<p align="justify">Applied Sciences</p>
 
-Asian Journal of Applied Chemistry Research
+<p align="justify">Asian Journal of Applied Chemistry Research</p>
 
-B P International
+<p align="justify">B P International</p>
 
-Biodiversitas Journal of Biological Diversity
+<p align="justify">Biodiversitas Journal of Biological Diversity</p>
 
-Bioengineering
+<p align="justify">Bioengineering</p>
 
-Biology
+<p align="justify">Biology</p>
 
-BioMed Research International
+<p align="justify">BioMed Research International</p>
 
-BioMedInformatics
+<p align="justify">BioMedInformatics</p>
 
-Biomimetics
+<p align="justify">Biomimetics</p>
 
-Biomolecules
+<p align="justify">Biomolecules</p>
 
-Biosciences Biotechnology Research Asia
+<p align="justify">Biosciences Biotechnology Research Asia</p>
 
-BioTech
+<p align="justify">BioTech</p>
 
-Brain Sciences
+<p align="justify">Brain Sciences</p>
 
-Cancers
+<p align="justify">Cancers</p>
 
-Cells
+<p align="justify">Cells</p>
 
-Clinical Case Reports
+<p align="justify">Clinical Case Reports</p>
 
-Computers
+<p align="justify">Computers</p>
 
-Computers in Biology and Medicine
+<p align="justify">Computers in Biology and Medicine</p>
 
-Data
+<p align="justify">Data</p>
 
-Diseases
+<p align="justify">Diseases</p>
 
-Electroanalysis
+<p align="justify">Electroanalysis</p>
 
-Engineering Reports
+<p align="justify">Engineering Reports</p>
 
-European Journal of Nutrition & Food Safety
+<p align="justify">European Journal of Nutrition &amp; Food Safety</p>
 
-Foods
+<p align="justify">Foods</p>
 
-Frontiers in Bioinformatics, section Genomic Analysis
+<p align="justify">Frontiers in Bioinformatics, section Genomic Analysis</p>
 
-Frontiers in Chemistry, section Medicinal and Pharmaceutical Chemistry
+<p align="justify">Frontiers in Chemistry, section Medicinal and Pharmaceutical Chemistry</p>
 
-Frontiers in Chemistry, section Theoretical and Computational Chemistry
+<p align="justify">Frontiers in Chemistry, section Theoretical and Computational Chemistry</p>
 
-Frontiers in Genetics, section Computational Genomics
+<p align="justify">Frontiers in Genetics, section Computational Genomics</p>
 
-Frontiers in Immunology
+<p align="justify">Frontiers in Immunology</p>
 
-Frontiers in Medicine, section Precision Medicine
+<p align="justify">Frontiers in Medicine, section Precision Medicine</p>
 
-Frontiers in Oncology, section Molecular and Cellular Oncology
+<p align="justify">Frontiers in Oncology, section Molecular and Cellular Oncology</p>
 
-Genes
+<p align="justify">Genes</p>
 
-Healthcare
+<p align="justify">Healthcare</p>
 
-International Journal of Molecular Sciences
+<p align="justify">International Journal of Molecular Sciences</p>
 
-International Journal of Plant & Soil Science
+<p align="justify">International Journal of Plant &amp; Soil Science</p>
 
-International Journal of Translational Medicine
+<p align="justify">International Journal of Translational Medicine</p>
 
-Journal of Advances in Biology & Biotechnology
+<p align="justify">Journal of Advances in Biology &amp; Biotechnology</p>
 
-Journal of Applied Life Sciences International
+<p align="justify">Journal of Applied Life Sciences International</p>
 
-Journal of Chemical Information and Modeling
+<p align="justify">Journal of Chemical Information and Modeling</p>
 
-Journal of Current Biomedical Reports
+<p align="justify">Journal of Current Biomedical Reports</p>
 
-Journal of Drug Delivery Science and Technology
+<p align="justify">Journal of Drug Delivery Science and Technology</p>
 
-Journal of Global Ecology and Environment
+<p align="justify">Journal of Global Ecology and Environment</p>
 
-Journal of Liquid Chromatography & Related Technologies
+<p align="justify">Journal of Liquid Chromatography &amp; Related Technologies</p>
 
-Journal of Research in Weed Science
+<p align="justify">Journal of Research in Weed Science</p>
 
-Journal of Scientific Research and Reports
+<p align="justify">Journal of Scientific Research and Reports</p>
 
-Life
+<p align="justify">Life</p>
 
-Medicina
+<p align="justify">Medicina</p>
 
-Microchemical Journal
+<p align="justify">Microchemical Journal</p>
 
-Microorganisms
+<p align="justify">Microorganisms</p>
 
-Nanomaterials
+<p align="justify">Nanomaterials</p>
 
-Nova Biotechnologica et Chimica
+<p align="justify">Nova Biotechnologica et Chimica</p>
 
-Pathogens
+<p align="justify">Pathogens</p>
 
-Pharmaceuticals
+<p align="justify">Pharmaceuticals</p>
 
-Sensors
+<p align="justify">Sensors</p>
 
-Technologies
+<p align="justify">Technologies</p>
 
 </details>
 
@@ -469,11 +485,11 @@ Technologies
 
 ### Languages
 
-**Persian (Farsi)** — Native Proficiency
+<p align="justify"><strong>Persian (Farsi)</strong> — Native Proficiency</p>
 
-**English** — Professional Working Proficiency
+<p align="justify"><strong>English</strong> — Professional Working Proficiency</p>
 
-**Korean** — Elementary Proficiency
+<p align="justify"><strong>Korean</strong> — Elementary Proficiency</p>
 
 </details>
 
@@ -557,5 +573,7 @@ Technologies
 <div align="center">
 
 *Advancing Molecular Sciences Through Artificial Intelligence and Computational Modeling*
+
+</div>
 
 </div>
