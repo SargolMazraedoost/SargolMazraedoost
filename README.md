@@ -401,6 +401,8 @@ Islamic Azad University of Lahijan, Iran<br />
 
 <p align="justify">Clinical Case Reports</p>
 
+<p align="justify">Computation</p>
+
 <p align="justify">Computers</p>
 
 <p align="justify">Computers in Biology and Medicine</p>
@@ -478,6 +480,12 @@ Islamic Azad University of Lahijan, Iran<br />
 <p align="justify">Sensors</p>
 
 <p align="justify">Technologies</p>
+
+<p align="justify">
+  <a href="https://www.webofscience.com/wos/author/record/AAG-1225-2020">
+    <strong>www.webofscience.com</strong>
+  </a>
+</p>
 
 </details>
 
