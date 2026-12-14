@@ -428,17 +428,46 @@ Islamic Azad University of Lahijan, Iran<br />
 
 ------------------------------------------------------------------------
 
-### Conference Presentations
+## Conference Presentations
 
-<p align="justify">Research presented at the following scientific societies:</p>
+<details>
+<summary><b>View Conference Presentations</b></summary>
 
-<ul>
-<li align="justify"><strong>KCS</strong> — Korean Chemical Society</li>
-<li align="justify"><strong>KIChE</strong> — Korean Institute of Chemical Engineers</li>
-<li align="justify"><strong>KSBB</strong> — Korean Society for Biotechnology and Bioengineering</li>
-<li align="justify"><strong>KMB</strong> — Korean Society for Microbiology and Biotechnology</li>
-<li align="justify"><strong>KPPS</strong> — Korean Peptide and Protein Society</li>
-</ul>
+<br>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Liu, J. J. Transformer-Based Hybrid Model Predicts Small-Molecule Retention Times from SMILES. <strong>Poster Presentation.</strong> <em>Korean Chemical Society (KCS)</em>, April 23–25, <strong>2025</strong>. Suwon Convention Center (SCC), Suwon, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Liu, J. J. Enhancing Chromatographic Predictions: Machine Learning and Deep Learning for HPLC Retention Time Prediction. <strong>Oral Presentation.</strong> <em>Korean Institute of Chemical Engineers (KIChE)</em>, October 16–18, <strong>2024</strong>. Busan Exhibition and Convention Center (BEXCO), Busan, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Liu, J. J. Predictive Modeling of Chromatographic Retention Times: A Comparative Study of Machine Learning and Deep Learning Techniques. <strong>Oral Presentation.</strong> <em>Korean Society for Biotechnology and Bioengineering (KSBB)</em>, September 25–27, <strong>2024</strong>. International Convention Center (ICC), Jeju, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Yi, M.; Liu, J. J.; Lim, S. I. Analyzing Binding Free Energy Changes in the MBD2–p66α Coiled-Coil Complex: A Computational Modeling Approach. <strong>Poster Presentation.</strong> <em>Korean Society for Microbiology and Biotechnology (KMB)</em>, January 24–26, <strong>2024</strong>. Booyoung Resort, Jeju, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Yi, M.; Liu, J. J.; Lim, S. I. Computational Prediction of Binding Free Energy Changes in the MBD2–p66α Coiled-Coil Complex: A Double-System/Single-Box Strategy. <strong>Poster Presentation.</strong> <em>Korean Society for Biotechnology and Bioengineering (KSBB)</em>, October 4–6, <strong>2023</strong>. Busan Exhibition and Convention Center (BEXCO), Busan, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Yi, M.; Liu, J. J.; Lim, S. I. A Double-System/Single-Box Approach for Computational Prediction of Binding Free Energy Changes in the Coiled-Coil Complex between MBD2 and p66α. <strong>Poster Presentation.</strong> <em>26th Korean Peptide and Protein Society Symposium (KPPS)</em>, July 3–5, <strong>2023</strong>. Maison Glad, Jeju, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Yi, M.; Liu, J. J.; Lim, S. I. Computational Prediction of Binding Free Energy Changes in the MBD2–p66α Coiled-Coil Complex Using a Double-System/Single-Box Approach. <strong>Poster Presentation.</strong> <em>Korean Society for Microbiology and Biotechnology (KMB)</em>, June 21–23, <strong>2023</strong>. Gyeongju Hwabaek International Convention Center (HICO), Gyeongju, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Yi, M.; Liu, J. J.; Lim, S. I. <em>In Silico</em> Prediction of Binding Free Energy Changes in the MBD2–p66α Coiled-Coil Complex Using the MM/PB(GB)SA Method. <strong>Poster Presentation.</strong> <em>Korean Society for Biotechnology and Bioengineering (KSBB)</em>, April 12–14, <strong>2023</strong>. International Convention Center (ICC), Jeju, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Žuvela, P.; Ulenberg, S.; Bączek, T.; Liu, J. J. Development of Cross-Column RP-HPLC Quantitative Structure–Retention Relationship Models Using Machine Learning and Density Functional Theory. <strong>Poster Presentation.</strong> <em>Korean Institute of Chemical Engineers (KIChE)</em>, October 26–29, <strong>2022</strong>. Busan Exhibition and Convention Center (BEXCO), Busan, Republic of Korea.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Žuvela, P.; Ulenberg, S.; Bączek, T.; Liu, J. J. Machine Learning in Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development. <strong>Poster Presentation.</strong> <em>Korean Chemical Society (KCS)</em>, October 19–21, <strong>2022</strong>. Gyeongju Hwabaek International Convention Center (HICO), Gyeongju, Republic of Korea.</p>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Conference%20Presentations-10-2E86AB?style=for-the-badge" alt="Total Conference Presentations" />
+
+<img src="https://img.shields.io/badge/Oral%20Presentations-2-28A745?style=for-the-badge" alt="Oral Presentations" />
+
+<img src="https://img.shields.io/badge/Poster%20Presentations-8-6E56CF?style=for-the-badge" alt="Poster Presentations" />
+
+</div>
+
+</details>
 
 ------------------------------------------------------------------------
 
