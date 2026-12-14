@@ -257,13 +257,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify">For my complete and most up-to-date publication list, please visit my <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
 
-### 2026
-
 <p align="justify"><strong>Mazraedoost S</strong>, Kim Y. Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review. <em>Bioengineering</em>. 2026;13(12):1537.</p>
 
 <p align="justify"><a href="https://doi.org/10.3390/bioengineering13121537">DOI</a> · <a href="https://osf.io/9qxwt">Review Protocol</a></p>
-
-### 2025
 
 <p align="justify"><strong>Mazraedoost S</strong>, Sedigh Malekroodi H, Zuvela P, Yi M, Liu JJ. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model. <em>Journal of Chemical Information and Modeling</em>. 2025;65(7):3343–3356.</p>
 
@@ -273,17 +269,11 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">DOI</a> · <a href="https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity">Repository</a></p>
 
-### 2024
-
 <p align="justify"><strong>Mazraedoost S</strong>, Žuvela P, Ulenberg S, Bączek T, Liu JJ. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning. <em>Analytical and Bioanalytical Chemistry</em>. 2024;416(12):2951–2968.</p>
 
 <p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">DOI</a> · <a href="https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning">Repository</a></p>
 
-### 2022
-
 <p align="justify">Mousavi SM, Hashemi SA, <strong>Mazraedoost S</strong>, Chiang WH, Yousefi K, Arjmand O, Ghahramani Y, Gholami A, Omidifar N, Rumjit NP, Salari M. Anticancer, antimicrobial and biomedical features of polyoxometalate as advanced materials: A review study. <em>Inorganic Chemistry Communications</em>. 2022;146:110074.</p>
-
-### 2021
 
 <p align="justify">Mousavi SM, Hashemi SA, Behbudi G, <strong>Mazraedoost S</strong>, Omidifar N, Gholami A, Chiang WH, Babapoor A, Pynadathu Rumjit N. A review on health benefits of Malva sylvestris L. nutritional compounds for metabolites, antioxidants, and anti-inflammatory, anticancer, and antimicrobial applications. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2021;2021:5548404.</p>
 
@@ -295,15 +285,11 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify">Mousavi SM, Hashemi SA, Parvin N, Gholami A, Ramakrishna S, Omidifar N, Moghadami M, Chiang WH, <strong>Mazraedoost S</strong>. Recent biotechnological approaches for treatment of novel COVID-19: From bench to clinical trial. <em>Drug Metabolism Reviews</em>. 2021;53(1):141–170.</p>
 
-### 2020
-
 <p align="justify">Gholami A, Hashemi SA, Yousefi K, Mousavi SM, Chiang WH, Ramakrishna S, <strong>Mazraedoost S</strong>, Alizadeh A, Omidifar N, Behbudi G, Babapoor A. 3D nanostructures for tissue engineering, cancer therapy, and gene delivery. <em>Journal of Nanomaterials</em>. 2020;2020:1852946.</p>
 
 <p align="justify">Mousavi SM, Hashemi SA, Zarei M, Gholami A, Lai CW, Chiang WH, Omidifar N, Bahrani S, <strong>Mazraedoost S</strong>. Recent progress in chemical composition, production, and pharmaceutical effects of kombucha beverage: A complementary and alternative medicine. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2020;2020:4397543.</p>
 
 <p align="justify">Mousavi SM, Hashemi SA, Zarei M, Bahrani S, Savardashtaki A, Esmaeili H, Lai CW, <strong>Mazraedoost S</strong>, Abassi M, Ramavandi B. Data on cytotoxic and antibacterial activity of synthesized Fe3O4 nanoparticles using Malva sylvestris. <em>Data in Brief</em>. 2020;28:104929.</p>
-
-### 2019
 
 <p align="justify">Rasti B, <strong>Mazraedoost S</strong>, Panahi H, Falahati M, Attar F. New insights into the selective inhibition of the β-carbonic anhydrases of pathogenic bacteria Burkholderia pseudomallei and Francisella tularensis: A proteochemometrics study. <em>Molecular Diversity</em>. 2019;23(2):263–273.</p>
 
