@@ -257,48 +257,68 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify">For my complete and most up-to-date publication list, please visit my <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
 
-<p align="justify"><strong>Mazraedoost S</strong>, Kim Y. Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review. <em>Bioengineering</em>. 2026;13(12):1537.</p>
+<p align="justify"><strong>Mazraedoost, S.</strong>; Kim, Y. Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review. <em>Bioengineering</em> <strong>2026</strong>, <em>13</em> (12), 1537.</p>
 
 <p align="justify"><a href="https://doi.org/10.3390/bioengineering13121537">DOI</a> · <a href="https://osf.io/9qxwt">Review Protocol</a></p>
 
-<p align="justify"><strong>Mazraedoost S</strong>, Sedigh Malekroodi H, Zuvela P, Yi M, Liu JJ. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model. <em>Journal of Chemical Information and Modeling</em>. 2025;65(7):3343–3356.</p>
+<p align="justify"><strong>Mazraedoost, S.</strong>; Sedigh Malekroodi, H.; Žuvela, P.; Yi, M.; Liu, J. J. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model. <em>Journal of Chemical Information and Modeling</em> <strong>2025</strong>, <em>65</em> (7), 3343–3356.</p>
 
-<p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">DOI</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a></p>
+<p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">DOI</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a> · <strong>Selected for the Front Cover (2025)</strong></p>
 
-<p align="justify"><strong>Mazraedoost S</strong>, Malekroodi HS, Yi M, Liu JJ, Lim SI. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications. <em>Bulletin of the Korean Chemical Society</em>. 2025;46(1):57–68.</p>
+<p align="justify"><strong>Mazraedoost, S.</strong>; Malekroodi, H. S.; Yi, M.; Liu, J. J.; Lim, S. I. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications. <em>Bulletin of the Korean Chemical Society</em> <strong>2025</strong>, <em>46</em> (1), 57–68.</p>
 
 <p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">DOI</a> · <a href="https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity">Repository</a></p>
 
-<p align="justify"><strong>Mazraedoost S</strong>, Žuvela P, Ulenberg S, Bączek T, Liu JJ. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning. <em>Analytical and Bioanalytical Chemistry</em>. 2024;416(12):2951–2968.</p>
+<p align="justify"><strong>Mazraedoost, S.</strong>; Žuvela, P.; Ulenberg, S.; Bączek, T.; Liu, J. J. Cross-Column Density Functional Theory–Based Quantitative Structure-Retention Relationship Model Development Powered by Machine Learning. <em>Analytical and Bioanalytical Chemistry</em> <strong>2024</strong>, <em>416</em> (12), 2951–2968.</p>
 
 <p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">DOI</a> · <a href="https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning">Repository</a></p>
 
-<p align="justify">Mousavi SM, Hashemi SA, <strong>Mazraedoost S</strong>, Chiang WH, Yousefi K, Arjmand O, Ghahramani Y, Gholami A, Omidifar N, Rumjit NP, Salari M. Anticancer, antimicrobial and biomedical features of polyoxometalate as advanced materials: A review study. <em>Inorganic Chemistry Communications</em>. 2022;146:110074.</p>
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; <strong>Mazraedoost, S.</strong>; Chiang, W.-H.; Yousefi, K.; Arjmand, O.; Ghahramani, Y.; Gholami, A.; Omidifar, N.; Rumjit, N. P.; Salari, M.; Sadrmousavi-Dizaj, A. Anticancer, Antimicrobial and Biomedical Features of Polyoxometalate as Advanced Materials: A Review Study. <em>Inorganic Chemistry Communications</em> <strong>2022</strong>, <em>146</em>, 110074.</p>
 
-<p align="justify">Mousavi SM, Hashemi SA, Behbudi G, <strong>Mazraedoost S</strong>, Omidifar N, Gholami A, Chiang WH, Babapoor A, Pynadathu Rumjit N. A review on health benefits of Malva sylvestris L. nutritional compounds for metabolites, antioxidants, and anti-inflammatory, anticancer, and antimicrobial applications. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2021;2021:5548404.</p>
+<p align="justify"><a href="https://doi.org/10.1016/j.inoche.2022.110074">DOI</a></p>
 
-<p align="justify">Mousavi SM, Hashemi SA, <strong>Mazraedoost S</strong>, Yousefi K, Gholami A, Behbudi G, Ramakrishna S, Omidifar N, Alizadeh A, Chiang WH. Multifunctional gold nanorod for therapeutic applications and pharmaceutical delivery considering cellular metabolic responses, oxidative stress and cellular longevity. <em>Nanomaterials</em>. 2021;11(7):1868.</p>
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Behbudi, G.; <strong>Mazraedoost, S.</strong>; Omidifar, N.; Gholami, A.; Chiang, W.-H.; Babapoor, A.; Rumjit, N. P. A Review on Health Benefits of <i>Malva sylvestris</i> L. Nutritional Compounds for Metabolites, Antioxidants, and Anti-Inflammatory, Anticancer, and Antimicrobial Applications. <em>Evidence-Based Complementary and Alternative Medicine</em> <strong>2021</strong>, <em>2021</em>, 5548404.</p>
 
-<p align="justify">Mousavi SM, Hashemi SA, Gholami A, <strong>Mazraedoost S</strong>, Chiang WH, Arjmand O, Omidifar N, Babapoor A. Precise blood glucose sensing by nitrogen-doped graphene quantum dots for tight control of diabetes. <em>Journal of Sensors</em>. 2021;2021:5580203.</p>
+<p align="justify"><a href="https://doi.org/10.1155/2021/5548404">DOI</a></p>
 
-<p align="justify">Mehdizadeh M, Mushtaq W, Siddiqui SA, Ayadi S, Kaur P, Yeboah S, <strong>Mazraedoost S</strong>, Al-Taey DK, Tampubolon K. Herbicide residues in agroecosystems: Fate, detection, and effect on non-target plants. <em>Reviews in Agricultural Science</em>. 2021;9:157–167.</p>
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; <strong>Mazraedoost, S.</strong>; Yousefi, K.; Gholami, A.; Behbudi, G.; Ramakrishna, S.; Omidifar, N.; Alizadeh, A.; Chiang, W.-H. Multifunctional Gold Nanorod for Therapeutic Applications and Pharmaceutical Delivery Considering Cellular Metabolic Responses, Oxidative Stress and Cellular Longevity. <em>Nanomaterials</em> <strong>2021</strong>, <em>11</em> (7), 1868.</p>
 
-<p align="justify">Mousavi SM, Hashemi SA, Parvin N, Gholami A, Ramakrishna S, Omidifar N, Moghadami M, Chiang WH, <strong>Mazraedoost S</strong>. Recent biotechnological approaches for treatment of novel COVID-19: From bench to clinical trial. <em>Drug Metabolism Reviews</em>. 2021;53(1):141–170.</p>
+<p align="justify"><a href="https://doi.org/10.3390/nano11071868">DOI</a></p>
 
-<p align="justify">Gholami A, Hashemi SA, Yousefi K, Mousavi SM, Chiang WH, Ramakrishna S, <strong>Mazraedoost S</strong>, Alizadeh A, Omidifar N, Behbudi G, Babapoor A. 3D nanostructures for tissue engineering, cancer therapy, and gene delivery. <em>Journal of Nanomaterials</em>. 2020;2020:1852946.</p>
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Gholami, A.; <strong>Mazraedoost, S.</strong>; Chiang, W.-H.; Arjmand, O.; Omidifar, N.; Babapoor, A. Precise Blood Glucose Sensing by Nitrogen-Doped Graphene Quantum Dots for Tight Control of Diabetes. <em>Journal of Sensors</em> <strong>2021</strong>, <em>2021</em>, 5580203.</p>
 
-<p align="justify">Mousavi SM, Hashemi SA, Zarei M, Gholami A, Lai CW, Chiang WH, Omidifar N, Bahrani S, <strong>Mazraedoost S</strong>. Recent progress in chemical composition, production, and pharmaceutical effects of kombucha beverage: A complementary and alternative medicine. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2020;2020:4397543.</p>
+<p align="justify"><a href="https://doi.org/10.1155/2021/5580203">DOI</a></p>
 
-<p align="justify">Mousavi SM, Hashemi SA, Zarei M, Bahrani S, Savardashtaki A, Esmaeili H, Lai CW, <strong>Mazraedoost S</strong>, Abassi M, Ramavandi B. Data on cytotoxic and antibacterial activity of synthesized Fe3O4 nanoparticles using Malva sylvestris. <em>Data in Brief</em>. 2020;28:104929.</p>
+<p align="justify">Mehdizadeh, M.; Mushtaq, W.; Siddiqui, S. A.; Ayadi, S.; Kaur, P.; Yeboah, S.; <strong>Mazraedoost, S.</strong>; Al-Taey, D. K. A.; Tampubolon, K. Herbicide Residues in Agroecosystems: Fate, Detection, and Effect on Non-Target Plants. <em>Reviews in Agricultural Science</em> <strong>2021</strong>, <em>9</em>, 157–167.</p>
 
-<p align="justify">Rasti B, <strong>Mazraedoost S</strong>, Panahi H, Falahati M, Attar F. New insights into the selective inhibition of the β-carbonic anhydrases of pathogenic bacteria Burkholderia pseudomallei and Francisella tularensis: A proteochemometrics study. <em>Molecular Diversity</em>. 2019;23(2):263–273.</p>
+<p align="justify"><a href="https://doi.org/10.7831/ras.9.0_157">DOI</a></p>
+
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Parvin, N.; Gholami, A.; Ramakrishna, S.; Omidifar, N.; Moghadami, M.; Chiang, W.-H.; <strong>Mazraedoost, S.</strong> Recent Biotechnological Approaches for Treatment of Novel COVID-19: From Bench to Clinical Trial. <em>Drug Metabolism Reviews</em> <strong>2021</strong>, <em>53</em> (1), 141–170.</p>
+
+<p align="justify"><a href="https://doi.org/10.1080/03602532.2020.1845201">DOI</a></p>
+
+<p align="justify">Gholami, A.; Hashemi, S. A.; Yousefi, K.; Mousavi, S. M.; Chiang, W.-H.; Ramakrishna, S.; <strong>Mazraedoost, S.</strong>; Alizadeh, A.; Omidifar, N.; Behbudi, G.; Babapoor, A. 3D Nanostructures for Tissue Engineering, Cancer Therapy, and Gene Delivery. <em>Journal of Nanomaterials</em> <strong>2020</strong>, <em>2020</em>, 1852946.</p>
+
+<p align="justify"><a href="https://doi.org/10.1155/2020/1852946">DOI</a></p>
+
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Zarei, M.; Gholami, A.; Lai, C. W.; Chiang, W.-H.; Omidifar, N.; Bahrani, S.; <strong>Mazraedoost, S.</strong> Recent Progress in Chemical Composition, Production and Pharmaceutical Effects of Kombucha Beverage: A Complementary and Alternative Medicine. <em>Evidence-Based Complementary and Alternative Medicine</em> <strong>2020</strong>, <em>2020</em>, 4397543.</p>
+
+<p align="justify"><a href="https://doi.org/10.1155/2020/4397543">DOI</a></p>
+
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Zarei, M.; Bahrani, S.; Savardashtaki, A.; Esmaeili, H.; Lai, C. W.; <strong>Mazraedoost, S.</strong>; Abassi, M.; Ramavandi, B. Data on Cytotoxic and Antibacterial Activity of Synthesized Fe<sub>3</sub>O<sub>4</sub> Nanoparticles Using <i>Malva sylvestris</i>. <em>Data in Brief</em> <strong>2020</strong>, <em>28</em>, 104929.</p>
+
+<p align="justify"><a href="https://doi.org/10.1016/j.dib.2019.104929">DOI</a></p>
+
+<p align="justify">Rasti, B.; <strong>Mazraedoost, S.</strong>; Panahi, H.; Falahati, M.; Attar, F. New Insights into the Selective Inhibition of the β-Carbonic Anhydrases of Pathogenic Bacteria <i>Burkholderia pseudomallei</i> and <i>Francisella tularensis</i>: A Proteochemometrics Study. <em>Molecular Diversity</em> <strong>2019</strong>, <em>23</em> (2), 263–273.</p>
+
+<p align="justify"><a href="https://doi.org/10.1007/s11030-018-9869-5">DOI</a></p>
 
 <br>
 
 <div align="center">
 
 <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">
-<img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+<img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar" />
 </a>
 
 <a href="https://doi.org/10.1021/acs.jcim.5c00167">
@@ -306,7 +326,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </a>
 
 <a href="https://github.com/SargolMazraedoost/RT-TR">
-<img src="https://img.shields.io/github/stars/SargolMazraedoost/RT-TR?style=for-the-badge&logo=github&label=RT--TR%20Stars" alt="RT-TR GitHub Stars" />
+<img src="https://img.shields.io/github/stars/SargolMazraedoost/RT-TR?style=for-the-badge&amp;logo=github&amp;label=RT--TR%20Stars" alt="RT-TR GitHub Stars" />
 </a>
 
 </div>
