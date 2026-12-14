@@ -76,16 +76,43 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 ------------------------------------------------------------------------
 
-## Selected Research Projects
+## Selected Research Papers
 
-<p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, and molecular modeling to address challenges in chromatographic retention time prediction and molecular interactions.</p>
+<p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, cheminformatics, and molecular modeling to address challenges in chromatographic retention time prediction and molecular interactions.</p>
 
 <table>
 <tr>
 
-<td width="33%" valign="top" align="justify">
+<td width="50%" valign="top" align="justify">
 
-### 01 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
+### 01 · [Deep Learning for Retention Time Prediction](https://doi.org/10.3390/bioengineering13121537)
+
+<p align="justify"><strong>Deep Learning → Systematic Review</strong></p>
+
+<p align="justify">A systematic review and critical evaluation of deep-learning approaches for reversed-phase liquid chromatographic retention time prediction of small molecules and pharmaceuticals.</p>
+
+<p align="justify"><strong>Research Highlights</strong></p>
+
+<ul>
+<li align="justify"><strong>594</strong> records identified</li>
+<li align="justify"><strong>33</strong> eligible studies systematically reviewed</li>
+<li align="justify">Comparative assessment of deep-learning architectures and predictive performance</li>
+<li align="justify">Critical evaluation of data leakage, generalizability, and risk of bias</li>
+</ul>
+
+<p align="justify"><strong>Methods</strong></p>
+
+<p align="justify"><code>Deep Learning</code> <code>PRISMA 2020</code> <code>QSRR</code> <code>Risk-of-Bias Assessment</code> <code>RP-LC</code></p>
+
+<p align="justify"><strong>Resources</strong></p>
+
+<p align="justify"><a href="https://doi.org/10.3390/bioengineering13121537">Publication</a> · <a href="https://osf.io/9qxwt">Review Protocol</a></p>
+
+</td>
+
+<td width="50%" valign="top" align="justify">
+
+### 02 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
 
 <p align="justify"><strong>SMILES → Retention Time</strong></p>
 
@@ -110,9 +137,12 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 </td>
 
-<td width="33%" valign="top" align="justify">
+</tr>
+<tr>
 
-### 02 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
+<td width="50%" valign="top" align="justify">
+
+### 03 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
 
 <p align="justify"><strong>Molecular Descriptors → Retention Prediction</strong></p>
 
@@ -137,9 +167,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 </td>
 
-<td width="33%" valign="top" align="justify">
+<td width="50%" valign="top" align="justify">
 
-### 03 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
+### 04 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
 
 <p align="justify"><strong>Protein Mutations → Binding Affinity</strong></p>
 
@@ -166,7 +196,6 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 </tr>
 </table>
-
 ------------------------------------------------------------------------
 
 ## Doctoral Dissertation
@@ -219,36 +248,72 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 ------------------------------------------------------------------------
 
-## Selected Publications
+## Publications
 
 <details>
-<summary><b>View Selected Publications</b></summary>
+<summary><b>View Publications</b></summary>
 
 <br>
 
 <p align="justify">For my complete and most up-to-date publication list, please visit my <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
 
-<p align="justify"><strong>1. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model</strong></p>
+### 2026
 
-<p align="justify"><em>Journal of Chemical Information and Modeling</em>, 65(7), 3343–3356.</p>
+<p align="justify"><strong>Mazraedoost S</strong>, Kim Y. Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review. <em>Bioengineering</em>. 2026;13(12):1537.</p>
+
+<p align="justify"><a href="https://doi.org/10.3390/bioengineering13121537">DOI</a> · <a href="https://osf.io/9qxwt">Review Protocol</a></p>
+
+### 2025
+
+<p align="justify"><strong>Mazraedoost S</strong>, Sedigh Malekroodi H, Zuvela P, Yi M, Liu JJ. Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model. <em>Journal of Chemical Information and Modeling</em>. 2025;65(7):3343–3356.</p>
 
 <p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">DOI</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a></p>
 
-<p align="justify"><strong>2. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications</strong></p>
+<p align="justify"><strong>Mazraedoost S</strong>, Malekroodi HS, Yi M, Liu JJ, Lim SI. Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications. <em>Bulletin of the Korean Chemical Society</em>. 2025;46(1):57–68.</p>
 
-<p align="justify"><em>Bulletin of the Korean Chemical Society</em>, 46(1), 57–68.</p>
+<p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">DOI</a> · <a href="https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity">Repository</a></p>
 
-<p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">DOI</a></p>
+### 2024
 
-<p align="justify"><strong>3. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning</strong></p>
+<p align="justify"><strong>Mazraedoost S</strong>, Žuvela P, Ulenberg S, Bączek T, Liu JJ. Cross-Column Density Functional Theory-Based Quantitative Structure–Retention Relationship Model Development Powered by Machine Learning. <em>Analytical and Bioanalytical Chemistry</em>. 2024;416(12):2951–2968.</p>
 
-<p align="justify"><em>Analytical and Bioanalytical Chemistry</em>, 416(12), 2951–2968.</p>
+<p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">DOI</a> · <a href="https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning">Repository</a></p>
 
-<p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">DOI</a></p>
+### 2022
+
+<p align="justify">Mousavi SM, Hashemi SA, <strong>Mazraedoost S</strong>, Chiang WH, Yousefi K, Arjmand O, Ghahramani Y, Gholami A, Omidifar N, Rumjit NP, Salari M. Anticancer, antimicrobial and biomedical features of polyoxometalate as advanced materials: A review study. <em>Inorganic Chemistry Communications</em>. 2022;146:110074.</p>
+
+### 2021
+
+<p align="justify">Mousavi SM, Hashemi SA, Behbudi G, <strong>Mazraedoost S</strong>, Omidifar N, Gholami A, Chiang WH, Babapoor A, Pynadathu Rumjit N. A review on health benefits of Malva sylvestris L. nutritional compounds for metabolites, antioxidants, and anti-inflammatory, anticancer, and antimicrobial applications. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2021;2021:5548404.</p>
+
+<p align="justify">Mousavi SM, Hashemi SA, <strong>Mazraedoost S</strong>, Yousefi K, Gholami A, Behbudi G, Ramakrishna S, Omidifar N, Alizadeh A, Chiang WH. Multifunctional gold nanorod for therapeutic applications and pharmaceutical delivery considering cellular metabolic responses, oxidative stress and cellular longevity. <em>Nanomaterials</em>. 2021;11(7):1868.</p>
+
+<p align="justify">Mousavi SM, Hashemi SA, Gholami A, <strong>Mazraedoost S</strong>, Chiang WH, Arjmand O, Omidifar N, Babapoor A. Precise blood glucose sensing by nitrogen-doped graphene quantum dots for tight control of diabetes. <em>Journal of Sensors</em>. 2021;2021:5580203.</p>
+
+<p align="justify">Mehdizadeh M, Mushtaq W, Siddiqui SA, Ayadi S, Kaur P, Yeboah S, <strong>Mazraedoost S</strong>, Al-Taey DK, Tampubolon K. Herbicide residues in agroecosystems: Fate, detection, and effect on non-target plants. <em>Reviews in Agricultural Science</em>. 2021;9:157–167.</p>
+
+<p align="justify">Mousavi SM, Hashemi SA, Parvin N, Gholami A, Ramakrishna S, Omidifar N, Moghadami M, Chiang WH, <strong>Mazraedoost S</strong>. Recent biotechnological approaches for treatment of novel COVID-19: From bench to clinical trial. <em>Drug Metabolism Reviews</em>. 2021;53(1):141–170.</p>
+
+### 2020
+
+<p align="justify">Gholami A, Hashemi SA, Yousefi K, Mousavi SM, Chiang WH, Ramakrishna S, <strong>Mazraedoost S</strong>, Alizadeh A, Omidifar N, Behbudi G, Babapoor A. 3D nanostructures for tissue engineering, cancer therapy, and gene delivery. <em>Journal of Nanomaterials</em>. 2020;2020:1852946.</p>
+
+<p align="justify">Mousavi SM, Hashemi SA, Zarei M, Gholami A, Lai CW, Chiang WH, Omidifar N, Bahrani S, <strong>Mazraedoost S</strong>. Recent progress in chemical composition, production, and pharmaceutical effects of kombucha beverage: A complementary and alternative medicine. <em>Evidence-Based Complementary and Alternative Medicine</em>. 2020;2020:4397543.</p>
+
+<p align="justify">Mousavi SM, Hashemi SA, Zarei M, Bahrani S, Savardashtaki A, Esmaeili H, Lai CW, <strong>Mazraedoost S</strong>, Abassi M, Ramavandi B. Data on cytotoxic and antibacterial activity of synthesized Fe3O4 nanoparticles using Malva sylvestris. <em>Data in Brief</em>. 2020;28:104929.</p>
+
+### 2019
+
+<p align="justify">Rasti B, <strong>Mazraedoost S</strong>, Panahi H, Falahati M, Attar F. New insights into the selective inhibition of the β-carbonic anhydrases of pathogenic bacteria Burkholderia pseudomallei and Francisella tularensis: A proteochemometrics study. <em>Molecular Diversity</em>. 2019;23(2):263–273.</p>
 
 <br>
 
 <div align="center">
+
+<a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">
+<img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+</a>
 
 <a href="https://doi.org/10.1021/acs.jcim.5c00167">
 <img src="https://img.shields.io/badge/JCIM-Front%20Cover-6E56CF?style=for-the-badge" alt="JCIM Front Cover" />
