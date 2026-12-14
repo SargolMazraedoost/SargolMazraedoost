@@ -335,6 +335,29 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 ------------------------------------------------------------------------
 
+## Book Chapters
+
+<details>
+<summary><b>View Book Chapters</b></summary>
+
+<br>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Mousavi, S. M.; Kazemi, K.; Hashemi, S. A.; Chiang, W.-H.; Gholami, A.; Omidifar, N.; Afsa, M.; Babapoor, A.; Zarei, M. Molecular Dynamic Simulation with Protein and Detection of Repurposable Drugs for COVID-19. In <em>Coronavirus Drug Discovery</em>; Elsevier, <strong>2022</strong>; pp 273–297.</p>
+
+<p align="justify"><a href="https://doi.org/10.1016/B978-0-323-95578-2.00011-X">DOI</a></p>
+
+<p align="justify">Mousavi, S. M.; Hashemi, S. A.; Parvin, N.; Lai, C. W.; Bahrani, S.; Chiang, W.-H.; <strong>Mazraedoost, S.</strong> Carbon Substrates for Flexible Supercapacitors and Energy Storage Applications. In <em>Flexible Supercapacitor Nanoarchitectonics</em>; Wiley, <strong>2021</strong>; pp 95–141.</p>
+
+<p align="justify"><a href="https://doi.org/10.1002/9781119711469.ch5">DOI</a></p>
+
+<p align="justify">Raeisi, F.; Mousavi, S. M.; Hashemi, S. A.; Malekpour, L.; Bahrani, S.; Lai, C. W.; Chiang, W.-H.; Babapoor, A.; <strong>Mazraedoost, S.</strong>; Esmaeili, H. Application of Biosurfactant as a Demulsifying and Emulsifying Agent in the Formulation of Petrochemical Products. In <em>Green Sustainable Process for Chemical and Environmental Engineering and Science</em>; Elsevier, <strong>2021</strong>; pp 399–422.</p>
+
+<p align="justify"><a href="https://doi.org/10.1016/B978-0-12-823380-1.00016-2">DOI</a></p>
+
+</details>
+
+------------------------------------------------------------------------
+
 ## Academic Background
 
 <details>
