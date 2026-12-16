@@ -480,7 +480,7 @@ Islamic Azad University of Lahijan, Iran<br />
 <p align="justify"><strong>Peer-Review Record:</strong> <a href="https://www.webofscience.com/wos/author/record/AAG-1225-2020">Web of Science Researcher Profile</a></p>
 
 <details>
-<summary><b>View Journals and Editorial Platforms </b></summary>
+<summary><b>View Journals and Editorial Platforms</b></summary>
 
 <br>
 
@@ -529,6 +529,8 @@ Islamic Azad University of Lahijan, Iran<br />
 <p align="justify">Computers</p>
 
 <p align="justify">Computers in Biology and Medicine</p>
+
+<p align="justify">Current Issues in Molecular Biology</p>
 
 <p align="justify">Data</p>
 
