@@ -102,10 +102,13 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <table width="100%">
 <tr>
-
 <td width="100%" valign="top" align="justify">
 
 ### 01 · [Ames Mutagenicity Benchmark (tox-ames-bench)](https://github.com/SargolMazraedoost/tox-ames-bench)
+
+<p align="justify"><strong>From Fingerprints to 3D Structure-Aware Transformers: Evaluating Ames Mutagenicity Modeling Pipelines under Repeated Scaffold-Balanced Evaluation</strong></p>
+
+<p><em>ACS Omega</em> | 2026</p>
 
 <p align="justify"><strong>Molecular Representations → Ames Mutagenicity</strong></p>
 
@@ -130,16 +133,18 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <p align="justify"><a href="https://doi.org/10.1021/acsomega.6c10434">Publication (ACS Omega)</a> · <a href="https://github.com/SargolMazraedoost/tox-ames-bench">Source Code and Data</a></p>
 
 </td>
-
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-
 <td width="100%" valign="top" align="justify">
 
 ### 02 · [Deep Learning for Retention Time Prediction](https://doi.org/10.3390/bioengineering13121537)
+
+<p align="justify"><strong>Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review</strong></p>
+
+<p><em>Bioengineering</em> | 2026</p>
 
 <p align="justify"><strong>Deep Learning → Systematic Review</strong></p>
 
@@ -163,16 +168,18 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <p align="justify"><a href="https://doi.org/10.3390/bioengineering13121537">Publication</a> · <a href="https://osf.io/9qxwt">Review Protocol</a></p>
 
 </td>
-
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-
 <td width="100%" valign="top" align="justify">
 
 ### 03 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
+
+<p align="justify"><strong>Prediction of Chromatographic Retention Time of a Small Molecule from SMILES Representation Using a Hybrid Transformer-LSTM Model</strong></p>
+
+<p><em>Journal of Chemical Information and Modeling</em> | 2025 | Selected for the Front Cover</p>
 
 <p align="justify"><strong>SMILES → Retention Time</strong></p>
 
@@ -196,16 +203,18 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <p align="justify"><a href="https://doi.org/10.1021/acs.jcim.5c00167">Publication</a> · <a href="https://github.com/SargolMazraedoost/RT-TR">Source Code</a></p>
 
 </td>
-
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-
 <td width="100%" valign="top" align="justify">
 
 ### 04 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
+
+<p align="justify"><strong>Cross-Column Density Functional Theory–Based Quantitative Structure-Retention Relationship Model Development Powered by Machine Learning</strong></p>
+
+<p><em>Analytical and Bioanalytical Chemistry</em> | 2024</p>
 
 <p align="justify"><strong>Molecular Descriptors → Retention Prediction</strong></p>
 
@@ -229,16 +238,18 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <p align="justify"><a href="https://doi.org/10.1007/s00216-024-05243-7">Publication</a> · <a href="https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning">Repository</a></p>
 
 </td>
-
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-
 <td width="100%" valign="top" align="justify">
 
 ### 05 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
+
+<p align="justify"><strong>Integrative Computational Pipeline for Identifying Binding-Enhancing Mutations Targeting the MBD2–p66α Interaction: Implications for Therapeutic Applications</strong></p>
+
+<p><em>Bulletin of the Korean Chemical Society</em> | 2025</p>
 
 <p align="justify"><strong>Protein Mutations → Binding Affinity</strong></p>
 
@@ -262,9 +273,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <p align="justify"><a href="https://doi.org/10.1002/bkcs.12923">Publication</a> · <a href="https://github.com/SargolMazraedoost/MBD2-p66alpha-Binding-Affinity">Repository</a></p>
 
 </td>
-
 </tr>
 </table>
+
 ------------------------------------------------------------------------
 
 ## Doctoral Dissertation
@@ -778,7 +789,7 @@ Islamic Azad University of Lahijan, Iran<br />
 
 <br>
 
-📧 **Email:** [<Sargol.mazraedoost7@gmail.com>](mailto:Sargol.mazraedoost7@gmail.com)
+📧 **Email:** [Sargol.mazraedoost7@gmail.com](mailto:Sargol.mazraedoost7@gmail.com)
 
 </div>
 
@@ -788,9 +799,6 @@ Islamic Azad University of Lahijan, Iran<br />
 
 *Advancing Molecular Sciences Through Artificial Intelligence and Computational Modeling*
 
-
-
 </div>
-
 
 </div>
