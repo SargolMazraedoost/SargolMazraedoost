@@ -48,15 +48,32 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <li align="justify"><strong>AI-Driven Cheminformatics and Bioinformatics</strong> (인공지능 기반 화학정보학 및 생물정보학)</li>
 <li align="justify"><strong>Machine Learning and Deep Learning</strong> (기계학습 및 딥러닝)</li>
 <li align="justify"><strong>Molecular Representation Learning: Fingerprints, Graphs, SMILES, and 3D Structures</strong> (분자 표현 학습: 분자 지문, 그래프, SMILES 및 3차원 구조)</li>
+<li align="justify"><strong>Graph Neural Networks, Molecular Language Models, and 3D Structure-Aware Transformers</strong> (그래프 신경망, 분자 언어 모델 및 3차원 구조 인식 트랜스포머)</li>
+<li align="justify"><strong>Model Benchmarking, Ensemble Learning, and Parameter-Efficient Fine-Tuning</strong> (모델 벤치마킹, 앙상블 학습 및 매개변수 효율적 미세조정)</li>
 </ul>
 
 #### Molecular Property Prediction (분자 물성 예측)
 
 <ul>
-<li align="justify"><strong>Quantitative Structure–Retention Relationship (QSRR) Modeling</strong> (정량적 구조-머무름 관계 모델링)</li>
 <li align="justify"><strong>Quantitative Structure–Activity Relationship (QSAR) Modeling</strong> (정량적 구조-활성 관계 모델링)</li>
 <li align="justify"><strong>Quantitative Structure–Property Relationship (QSPR) Modeling</strong> (정량적 구조-물성 관계 모델링)</li>
-<li align="justify"><strong>Computational Toxicology and Ames Mutagenicity Prediction</strong> (계산독성학 및 Ames 변이원성 예측)</li>
+</ul>
+
+#### Computational Toxicology and Chemical Safety (계산독성학 및 화학물질 안전성)
+
+<ul>
+<li align="justify"><strong>Ames Mutagenicity Prediction and Computational Toxicity Screening</strong> (Ames 변이원성 예측 및 계산독성 스크리닝)</li>
+<li align="justify"><strong>Chemical Dataset Harmonization and Scaffold-Balanced Model Evaluation</strong> (화학 데이터셋 통합 및 스캐폴드 균형 모델 평가)</li>
+<li align="justify"><strong>Applicability Domain, Structural Alert, and Model Reliability Analysis</strong> (적용 가능 영역, 구조적 경고 및 모델 신뢰성 분석)</li>
+</ul>
+
+#### Chromatographic Retention Modeling (크로마토그래피 머무름 모델링)
+
+<ul>
+<li align="justify"><strong>Quantitative Structure–Retention Relationship (QSRR) Modeling</strong> (정량적 구조-머무름 관계 모델링)</li>
+<li align="justify"><strong>SMILES-Based Retention Time Prediction and Transformer Models</strong> (SMILES 기반 머무름 시간 예측 및 트랜스포머 모델)</li>
+<li align="justify"><strong>Cross-Column RP-HPLC Prediction and DFT-Derived Molecular Descriptors</strong> (역상 HPLC 컬럼 간 예측 및 DFT 기반 분자 기술자)</li>
+<li align="justify"><strong>Systematic Reviews and Critical Evaluation of Deep Learning for Chromatography</strong> (크로마토그래피 딥러닝 연구의 체계적 문헌고찰 및 비판적 평가)</li>
 </ul>
 
 #### Computational Chemistry and Molecular Simulations (계산화학 및 분자 시뮬레이션)
@@ -67,12 +84,14 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <li align="justify"><strong>Binding and Solvation Free Energy Calculations</strong> (결합 및 용매화 자유에너지 계산)</li>
 </ul>
 
-#### Structure-Based Drug Discovery (구조 기반 신약 개발)
+#### Structure-Based Drug Discovery and Protein Engineering (구조 기반 신약 개발 및 단백질 공학)
 
 <ul>
 <li align="justify"><strong>Computer-Aided Drug Design and Virtual Screening</strong> (컴퓨터 기반 신약 설계 및 가상 스크리닝)</li>
 <li align="justify"><strong>Molecular Docking and Binding Affinity Prediction</strong> (분자 도킹 및 결합 친화도 예측)</li>
 <li align="justify"><strong>Protein–Ligand and Protein–Protein Interaction Analysis</strong> (단백질-리간드 및 단백질-단백질 상호작용 분석)</li>
+<li align="justify"><strong>Structure-Guided Protein Mutation Screening and Binding Affinity Enhancement</strong> (구조 기반 단백질 돌연변이 스크리닝 및 결합 친화도 향상)</li>
+<li align="justify"><strong>Alchemical Free Energy and MM/PBSA Calculations</strong> (알케미컬 자유에너지 및 MM/PBSA 계산)</li>
 </ul>
 
 ------------------------------------------------------------------------
@@ -84,7 +103,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <table>
 <tr>
 
-<td colspan="2" valign="top" align="justify">
+<td width="100%" valign="top" align="justify">
 
 ### 01 · [Ames Mutagenicity Benchmark (tox-ames-bench)](https://github.com/SargolMazraedoost/tox-ames-bench)
 
@@ -115,7 +134,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </tr>
 <tr>
 
-<td width="50%" valign="top" align="justify">
+<td width="100%" valign="top" align="justify">
 
 ### 02 · [Deep Learning for Retention Time Prediction](https://doi.org/10.3390/bioengineering13121537)
 
@@ -142,7 +161,10 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 </td>
 
-<td width="50%" valign="top" align="justify">
+</tr>
+<tr>
+
+<td width="100%" valign="top" align="justify">
 
 ### 03 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
 
@@ -172,7 +194,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </tr>
 <tr>
 
-<td width="50%" valign="top" align="justify">
+<td width="100%" valign="top" align="justify">
 
 ### 04 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
 
@@ -199,7 +221,10 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 </td>
 
-<td width="50%" valign="top" align="justify">
+</tr>
+<tr>
+
+<td width="100%" valign="top" align="justify">
 
 ### 05 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
 
