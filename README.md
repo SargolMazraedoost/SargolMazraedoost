@@ -4,7 +4,7 @@
 
 <img src="github-profile-banner.gif" alt="Animated pixel-art research profile banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=21&duration=3000&pause=1100&color=7779B8&center=true&vCenter=true&width=1000&height=65&lines=Hi+%F0%9F%91%8B%F0%9F%8F%BB+I%27m+Sargol+Mazraedoost%2C+Ph.D.;Full-Time+Research+Professor;AI-Driven+Cheminformatics+%26+Bioinformatics;Machine+Learning+%7C+Deep+Learning;Molecular+Property+Prediction;Molecular+Docking+%26+Molecular+Dynamics;Protein-Ligand+%26+Protein-Protein+Interactions;Turning+Molecular+Data+into+Scientific+Insights" alt="Animated academic introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=21&duration=3000&pause=1100&color=7779B8&center=true&vCenter=true&width=1000&height=65&lines=Hi+%F0%9F%91%8B%F0%9F%8F%BB+I%27m+Sargol+Mazraedoost%2C+Ph.D.;Full-Time+Research+Professor;AI-Driven+Cheminformatics+%26+Bioinformatics;Machine+Learning+%7C+Deep+Learning;Molecular+Property+Prediction;Computational+Toxicology+%26+Chemical+Safety;Molecular+Docking+%26+Molecular+Dynamics;Protein-Ligand+%26+Protein-Protein+Interactions;Turning+Molecular+Data+into+Scientific+Insights" alt="Animated academic introduction" />
 
 </div>
 
@@ -17,7 +17,7 @@ I currently serve as a <strong>Full-Time Research Professor (전임연구교수)
 </p>
 
 <p align="justify">
-My research centers on <strong>AI-driven cheminformatics and bioinformatics (인공지능 기반 화학정보학·생물정보학)</strong>, integrating density functional theory (DFT), machine learning (ML), deep learning (DL), and quantitative structure–retention relationship (QSRR), quantitative structure–activity relationship (QSAR), and quantitative structure–property relationship (QSPR) modeling. My research also encompasses molecular docking and molecular dynamics (MD) simulations to predict molecular properties and investigate protein–ligand and protein–protein interactions (분자 특성 예측 및 단백질 상호작용 분석).
+My research centers on <strong>AI-driven cheminformatics and bioinformatics (인공지능 기반 화학정보학·생물정보학)</strong>, integrating density functional theory (DFT), machine learning (ML), deep learning (DL), and quantitative structure–retention relationship (QSRR), quantitative structure–activity relationship (QSAR), and quantitative structure–property relationship (QSPR) modeling. My research also encompasses computational toxicology, molecular representation learning, molecular docking and molecular dynamics (MD) simulations to predict molecular properties and investigate protein–ligand and protein–protein interactions (분자 특성 예측 및 단백질 상호작용 분석).
 </p>
 
 ------------------------------------------------------------------------
@@ -47,7 +47,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <ul>
 <li align="justify"><strong>AI-Driven Cheminformatics and Bioinformatics</strong> (인공지능 기반 화학정보학 및 생물정보학)</li>
 <li align="justify"><strong>Machine Learning and Deep Learning</strong> (기계학습 및 딥러닝)</li>
-<li align="justify"><strong>Molecular Representation Learning and SMILES-Based Modeling</strong> (분자 표현 학습 및 SMILES 기반 모델링)</li>
+<li align="justify"><strong>Molecular Representation Learning: Fingerprints, Graphs, SMILES, and 3D Structures</strong> (분자 표현 학습: 분자 지문, 그래프, SMILES 및 3차원 구조)</li>
 </ul>
 
 #### Molecular Property Prediction (분자 물성 예측)
@@ -56,6 +56,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <li align="justify"><strong>Quantitative Structure–Retention Relationship (QSRR) Modeling</strong> (정량적 구조-머무름 관계 모델링)</li>
 <li align="justify"><strong>Quantitative Structure–Activity Relationship (QSAR) Modeling</strong> (정량적 구조-활성 관계 모델링)</li>
 <li align="justify"><strong>Quantitative Structure–Property Relationship (QSPR) Modeling</strong> (정량적 구조-물성 관계 모델링)</li>
+<li align="justify"><strong>Computational Toxicology and Ames Mutagenicity Prediction</strong> (계산독성학 및 Ames 변이원성 예측)</li>
 </ul>
 
 #### Computational Chemistry and Molecular Simulations (계산화학 및 분자 시뮬레이션)
@@ -78,14 +79,45 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 ## Selected Research Papers
 
-<p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, cheminformatics, and molecular modeling to address challenges in chromatographic retention time prediction and molecular interactions.</p>
+<p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, cheminformatics, and molecular modeling to address challenges in computational toxicology, chromatographic retention time prediction, and molecular interactions.</p>
 
 <table>
 <tr>
 
+<td colspan="2" valign="top" align="justify">
+
+### 01 · [Ames Mutagenicity Benchmark (tox-ames-bench)](https://github.com/SargolMazraedoost/tox-ames-bench)
+
+<p align="justify"><strong>Molecular Representations → Ames Mutagenicity</strong></p>
+
+<p align="justify">A comparative benchmark of fingerprint, molecular graph, SMILES transformer, and 3D structure-aware modeling pipelines for Ames mutagenicity prediction under a shared, repeated scaffold-balanced evaluation protocol.</p>
+
+<p align="justify"><strong>Research Highlights</strong></p>
+
+<ul>
+<li align="justify"><strong>11,805</strong> unique compounds harmonized from five public datasets</li>
+<li align="justify"><strong>25</strong> repeated scaffold-balanced 80/10/10 splits</li>
+<li align="justify">Cross-representation ensemble: <strong>87.82 ± 1.43% ROC-AUC</strong></li>
+<li align="justify">Best individual pipeline (fine-tuned Uni-Mol v2): <strong>87.57 ± 2.25% ROC-AUC</strong></li>
+<li align="justify">Parameter-efficient fine-tuning with DoRA, using less than 2.2% of encoder parameters, and structure-specific model reliability analysis</li>
+</ul>
+
+<p align="justify"><strong>Methods</strong></p>
+
+<p align="justify"><code>Molecular Fingerprints</code> <code>Chemprop</code> <code>ChemBERTa</code> <code>Uni-Mol</code> <code>DoRA</code> <code>Scaffold Splitting</code> <code>QSAR</code></p>
+
+<p align="justify"><strong>Resources</strong></p>
+
+<p align="justify"><a href="https://doi.org/10.1021/acsomega.6c10434">Publication (ACS Omega)</a> · <a href="https://github.com/SargolMazraedoost/tox-ames-bench">Source Code and Data</a></p>
+
+</td>
+
+</tr>
+<tr>
+
 <td width="50%" valign="top" align="justify">
 
-### 01 · [Deep Learning for Retention Time Prediction](https://doi.org/10.3390/bioengineering13121537)
+### 02 · [Deep Learning for Retention Time Prediction](https://doi.org/10.3390/bioengineering13121537)
 
 <p align="justify"><strong>Deep Learning → Systematic Review</strong></p>
 
@@ -112,7 +144,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <td width="50%" valign="top" align="justify">
 
-### 02 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
+### 03 · [RT-TR](https://github.com/SargolMazraedoost/RT-TR)
 
 <p align="justify"><strong>SMILES → Retention Time</strong></p>
 
@@ -142,7 +174,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <td width="50%" valign="top" align="justify">
 
-### 03 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
+### 04 · [Cross-Column QSRR](https://github.com/SargolMazraedoost/Cross-Column-QSRR-Machine-Learning)
 
 <p align="justify"><strong>Molecular Descriptors → Retention Prediction</strong></p>
 
@@ -169,7 +201,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <td width="50%" valign="top" align="justify">
 
-### 04 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
+### 05 · [MBD2–p66α](https://doi.org/10.1002/bkcs.12923)
 
 <p align="justify"><strong>Protein Mutations → Binding Affinity</strong></p>
 
@@ -230,6 +262,10 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify">Exploring molecular fingerprints, graph neural networks, molecular language models, and structure-aware representations for chemical property prediction.</p>
 
+### Computational Toxicology & Chemical Safety
+
+<p align="justify">Developing and rigorously evaluating QSAR and deep learning methods for Ames mutagenicity prediction, combining diverse molecular representations, scaffold-balanced evaluation, parameter-efficient fine-tuning, and applicability-domain analysis.</p>
+
 ### Molecular Docking & Molecular Dynamics
 
 <p align="justify">Investigating protein–ligand and protein–protein interactions using molecular docking, molecular dynamics simulations, and binding free-energy calculations.</p>
@@ -256,6 +292,10 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 <br>
 
 <p align="justify">For my complete and most up-to-date publication list, please visit my <a href="https://scholar.google.com/citations?user=tosxQUIAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
+
+<p align="justify"><strong>Mazraedoost, S.</strong>; Kim, Y. From Fingerprints to 3D Structure-Aware Transformers: Evaluating Ames Mutagenicity Modeling Pipelines under Repeated Scaffold-Balanced Evaluation. <em>ACS Omega</em> <strong>2026</strong>. Advance online publication.</p>
+
+<p align="justify"><a href="https://doi.org/10.1021/acsomega.6c10434">DOI</a> · <a href="https://github.com/SargolMazraedoost/tox-ames-bench">Source Code and Data</a></p>
 
 <p align="justify"><strong>Mazraedoost, S.</strong>; Kim, Y. Deep-Learning Prediction of Reversed-Phase Liquid Chromatographic Retention Times for Small Molecules and Pharmaceuticals: A Systematic Review. <em>Bioengineering</em> <strong>2026</strong>, <em>13</em> (12), 1537.</p>
 
@@ -323,6 +363,10 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <a href="https://doi.org/10.1021/acs.jcim.5c00167">
 <img src="https://img.shields.io/badge/JCIM-Front%20Cover-6E56CF?style=for-the-badge" alt="JCIM Front Cover" />
+</a>
+
+<a href="https://github.com/SargolMazraedoost/tox-ames-bench">
+<img src="https://img.shields.io/github/stars/SargolMazraedoost/tox-ames-bench?style=for-the-badge&amp;logo=github&amp;label=tox--ames--bench%20Stars" alt="tox-ames-bench GitHub Stars" />
 </a>
 
 <a href="https://github.com/SargolMazraedoost/RT-TR">
