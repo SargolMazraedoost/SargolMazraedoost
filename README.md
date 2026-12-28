@@ -100,7 +100,7 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 
 <p align="justify">A selection of my published research integrating artificial intelligence, computational chemistry, cheminformatics, and molecular modeling to address challenges in computational toxicology, chromatographic retention time prediction, and molecular interactions.</p>
 
-<table>
+<table width="100%">
 <tr>
 
 <td width="100%" valign="top" align="justify">
@@ -132,6 +132,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </td>
 
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 
 <td width="100%" valign="top" align="justify">
@@ -162,6 +165,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </td>
 
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 
 <td width="100%" valign="top" align="justify">
@@ -192,6 +198,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </td>
 
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 
 <td width="100%" valign="top" align="justify">
@@ -222,6 +231,9 @@ My research centers on <strong>AI-driven cheminformatics and bioinformatics (인
 </td>
 
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 
 <td width="100%" valign="top" align="justify">
