@@ -20,6 +20,7 @@ I currently serve as a <strong>Full-Time Research Professor (전임연구교수)
 My research centers on <strong>AI-driven cheminformatics and bioinformatics (인공지능 기반 화학정보학·생물정보학)</strong>, integrating density functional theory (DFT), machine learning (ML), deep learning (DL), and quantitative structure–retention relationship (QSRR), quantitative structure–activity relationship (QSAR), and quantitative structure–property relationship (QSPR) modeling. My research also encompasses computational toxicology, molecular representation learning, molecular docking and molecular dynamics (MD) simulations to predict molecular properties and investigate protein–ligand and protein–protein interactions (분자 특성 예측 및 단백질 상호작용 분석).
 </p>
 
+
 ------------------------------------------------------------------------
 
 ## Research Workflow
